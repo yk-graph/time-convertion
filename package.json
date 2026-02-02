@@ -1,6 +1,6 @@
 {
-  "name": "time-convertion",
-  "version": "1.0.0",
+  "name": "@yk-graph/time-convertion",
+  "version": "1.0.1",
   "description": "A utility package to help users convert time from their current location to different timezones",
   "main": "index.js",
   "scripts": {
