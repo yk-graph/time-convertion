@@ -1,0 +1,28 @@
+{
+  "name": "time-convertion",
+  "version": "1.0.0",
+  "description": "A utility package to help users convert time from their current location to different timezones",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon index.js",
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "time",
+    "timezone",
+    "converter",
+    "location",
+    "date",
+    "time-conversion",
+    "timezone-converter"
+  ],
+  "author": "yk-graph",
+  "license": "ISC",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yk-graph/time-convertion.git"
+  },
+  "homepage": "https://github.com/yk-graph/time-convertion#readme"
+}
